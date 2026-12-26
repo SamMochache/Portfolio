@@ -445,8 +445,6 @@ export function CaseStudy() {
 
         <Divider />
 
-        <Divider />
-
         {/* Tech Stack */}
         <FadeUp>
           <SectionLabel text="Technology" />
