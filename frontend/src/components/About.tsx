@@ -34,7 +34,7 @@ function ExecutivePortrait({ isInView }: PortraitProps) {
   const { theme } = useTheme();
   const isDark = theme === 'dark';
   const filterDark = 'grayscale(100%) contrast(1.18) brightness(0.88)';
-  const filterLight = 'grayscale(75%) contrast(1.08) brightness(1.04) sepia(8%)';
+  const filterLight = 'saturate(0.96) contrast(1.02) brightness(1)';
   const filterHover = 'grayscale(0%) contrast(1.05) brightness(0.95)';
   const shadowDark =
   '0 0 60px rgba(255,255,255,0.03), 0 20px 60px rgba(0,0,0,0.5)';
@@ -75,7 +75,7 @@ function ExecutivePortrait({ isInView }: PortraitProps) {
             borderRadius: '14px',
             background: isDark ?
             'radial-gradient(ellipse at center, transparent 45%, rgba(11,11,15,0.55) 100%)' :
-            'radial-gradient(ellipse at center, transparent 45%, rgba(248,246,241,0.4) 100%)'
+            'none'
           }}
           aria-hidden="true" />
 
@@ -108,7 +108,7 @@ function ExecutivePortrait({ isInView }: PortraitProps) {
             objectPosition: 'center top'
           }}
           onMouseEnter={(e) => {
-            if (isDark) e.currentTarget.style.filter = filterHover;
+            e.currentTarget.style.filter = isDark ? filterHover : 'saturate(1) contrast(1.02) brightness(1)';
           }}
           onMouseLeave={(e) => {
             e.currentTarget.style.filter = isDark ? filterDark : filterLight;
