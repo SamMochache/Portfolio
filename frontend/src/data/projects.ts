@@ -1,19 +1,12 @@
-export interface ProjectMetric {
-  value: string;
-  label: string;
-}
-
 export interface Project {
   slug: string;
   title: string;
   tags: string[];
   shortDescription: string;
-  metrics: ProjectMetric[];
   overview: string;
   challenge: string;
   solution: string;
   architecture: string[];
-  results: ProjectMetric[];
   techStack: string[];
 }
 
@@ -24,8 +17,6 @@ export const PROJECTS: Project[] = [
   tags: ['FinTech', 'Security', 'Scale'],
   shortDescription:
   'End-to-end wealth management platform with real-time portfolio analytics, encrypted client communications, and institutional-grade security.',
-  metrics: [],
-
   overview:
   'A comprehensive private wealth management platform engineered for a family office managing assets across its operating regions. The system required absolute data sovereignty, real-time analytics, and a client-facing interface that communicated trust and precision.',
   challenge:
@@ -39,8 +30,6 @@ export const PROJECTS: Project[] = [
   'Jurisdiction-aware data residency routing',
   'Encrypted client communication layer with key rotation',
   'Multi-region active-active deployment to improve availability and resilience'],
-
-  results: [],
 
   techStack: [
   'TypeScript',
