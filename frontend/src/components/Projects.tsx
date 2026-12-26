@@ -46,7 +46,7 @@ function ProjectCard({ project, index }: ProjectCardProps) {
 
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12">
         {/* Left: Project Info */}
-        <div className="lg:col-span-7 flex flex-col gap-5">
+        <div className="lg:col-span-12 flex flex-col gap-5">
           {/* Tags */}
           <div className="flex flex-wrap gap-2">
             {project.tags.map((tag) =>
@@ -107,40 +107,6 @@ function ProjectCard({ project, index }: ProjectCardProps) {
           </div>
         </div>
 
-        {/* Right: Metrics */}
-        <div className="lg:col-span-5 flex flex-col justify-center gap-6">
-          <div
-            className="grid grid-cols-3 lg:grid-cols-1 gap-4 lg:gap-6 pt-6 lg:pt-0 lg:pl-8"
-            style={{
-              borderTop: '1px solid var(--border-subtle)'
-            }}>
-
-            {project.metrics.map((metric) =>
-            <div key={metric.label} className="flex flex-col gap-1">
-                <span
-                className="font-heading font-light"
-                style={{
-                  fontSize: 'clamp(1.3rem, 2vw, 1.8rem)',
-                  color: 'var(--accent-gold)',
-                  lineHeight: 1,
-                  letterSpacing: '-0.02em'
-                }}>
-
-                  {metric.value}
-                </span>
-                <span
-                className="font-body text-xs"
-                style={{
-                  color: 'var(--text-tertiary)',
-                  letterSpacing: '0.1em'
-                }}>
-
-                  {metric.label}
-                </span>
-              </div>
-            )}
-          </div>
-        </div>
       </div>
     </motion.article>);
 
