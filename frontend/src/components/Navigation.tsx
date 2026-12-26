@@ -108,9 +108,9 @@ export function Navigation() {
               style={{
                 color: 'var(--accent-gold)'
               }}
-              aria-label="Return to top">
+              aria-label="Sam Mochache — return to top">
 
-              A.R.
+              Sam Mochache
             </button>
 
             {/* Desktop Nav Links */}
