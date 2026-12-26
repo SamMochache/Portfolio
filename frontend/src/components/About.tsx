@@ -1,24 +1,6 @@
 import React, { useRef, Children, lazy } from 'react';
 import { motion, useInView } from 'framer-motion';
 import { useTheme } from '../context/ThemeContext';
-const stats = [
-{
-  value: '6+',
-  label: 'Years of Practice'
-},
-{
-  value: '40+',
-  label: 'Systems Built'
-},
-{
-  value: '$1B+',
-  label: 'Processed'
-},
-{
-  value: '99.99%',
-  label: 'Uptime Delivered'
-}];
-
 const PORTRAIT_URL = "/Sam_Mochache.png";
 
 function GrainOverlay() {
@@ -270,12 +252,9 @@ export function About() {
                   color: 'var(--text-secondary)'
                 }}>
 
-                For over a decade, I have designed and deployed private digital
-                infrastructure for ventures where failure is not an option. My
-                work operates at the intersection of engineering precision and
-                business strategy — building systems that handle
-                institutional-grade volume, protect sensitive data, and scale
-                without friction.
+                I design and develop digital systems with a focus on sound
+                engineering, dependable infrastructure, data protection, and
+                practical business needs.
               </p>
               <p
                 className="font-body font-light text-base leading-relaxed"
@@ -283,11 +262,9 @@ export function About() {
                   color: 'var(--text-secondary)'
                 }}>
 
-                I do not build websites. I architect the digital foundations
-                upon which high-stakes businesses operate. Each engagement is
-                treated with the discretion of a private counsel and the rigor
-                of a principal engineer — because the systems I build often
-                become the most critical infrastructure my clients own.
+                My work spans backend platforms, full-stack applications,
+                automation, and intelligent systems. I value clear architecture,
+                maintainable software, and solutions grounded in real requirements.
               </p>
               <p
                 className="font-body font-light text-base leading-relaxed"
@@ -295,51 +272,11 @@ export function About() {
                   color: 'var(--text-secondary)'
                 }}>
 
-                My clients are founders, family offices, fintech executives, and
-                private ventures who require measurable outcomes, long-term
-                thinking, and absolute confidentiality. I operate with a limited
-                client roster by design.
+                I approach each project with care, technical curiosity, and an
+                emphasis on building software that is useful, secure, and
+                maintainable.
               </p>
             </motion.div>
-
-            {/* Stats row */}
-            <motion.div
-              variants={containerVariants}
-              className="grid grid-cols-2 md:grid-cols-4 gap-8 pt-10"
-              style={{
-                borderTop: '1px solid var(--border-subtle)'
-              }}>
-
-              {stats.map((stat) =>
-              <motion.div
-                key={stat.label}
-                variants={itemVariants}
-                className="flex flex-col gap-2">
-
-                  <span
-                  className="font-heading font-light"
-                  style={{
-                    fontSize: 'clamp(1.8rem, 3vw, 2.8rem)',
-                    color: 'var(--accent-gold)',
-                    letterSpacing: '-0.02em',
-                    lineHeight: 1
-                  }}>
-
-                    {stat.value}
-                  </span>
-                  <span
-                  className="font-body text-xs uppercase"
-                  style={{
-                    color: 'var(--text-tertiary)',
-                    letterSpacing: '0.15em'
-                  }}>
-
-                    {stat.label}
-                  </span>
-                </motion.div>
-              )}
-            </motion.div>
-          </motion.div>
 
           {/* Right: Portrait */}
           <div className="lg:col-span-5 flex justify-center lg:justify-end mt-8 lg:mt-0">
