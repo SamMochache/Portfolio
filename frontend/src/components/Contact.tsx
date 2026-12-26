@@ -364,7 +364,7 @@ export function Contact() {
                     color: 'var(--text-tertiary)'
                   }}>
 
-                    Response within 48 hours. Discretion guaranteed.
+                    Thank you for reaching out.
                   </p>
                 </div>
               </form>
