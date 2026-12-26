@@ -277,6 +277,7 @@ export function About() {
                 maintainable.
               </p>
             </motion.div>
+          </motion.div>
 
           {/* Right: Portrait */}
           <div className="lg:col-span-5 flex justify-center lg:justify-end mt-8 lg:mt-0">
