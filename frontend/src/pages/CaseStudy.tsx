@@ -294,57 +294,6 @@ export function CaseStudy() {
             {project.shortDescription}
           </motion.p>
 
-          {/* Top metrics bar */}
-          <motion.div
-            className="grid grid-cols-2 md:grid-cols-3 gap-px"
-            style={{
-              backgroundColor: 'var(--border-subtle)'
-            }}
-            initial={{
-              opacity: 0,
-              y: 16
-            }}
-            animate={{
-              opacity: 1,
-              y: 0
-            }}
-            transition={{
-              duration: 0.7,
-              delay: 0.35,
-              ease
-            }}>
-
-            {project.metrics.map((m) =>
-            <div
-              key={m.label}
-              className="flex flex-col gap-2 p-6 md:p-8"
-              style={{
-                backgroundColor: 'var(--bg-card)'
-              }}>
-
-                <span
-                className="font-heading font-light"
-                style={{
-                  fontSize: 'clamp(1.6rem, 3vw, 2.5rem)',
-                  color: 'var(--accent-gold)',
-                  lineHeight: 1,
-                  letterSpacing: '-0.02em'
-                }}>
-
-                  {m.value}
-                </span>
-                <span
-                className="font-body text-xs uppercase"
-                style={{
-                  color: 'var(--text-tertiary)',
-                  letterSpacing: '0.15em'
-                }}>
-
-                  {m.label}
-                </span>
-              </div>
-            )}
-          </motion.div>
         </div>
       </section>
 
@@ -490,61 +439,6 @@ export function CaseStudy() {
                   {item}
                 </p>
               </motion.div>
-            )}
-          </div>
-        </FadeUp>
-
-        <Divider />
-
-        {/* Results */}
-        <FadeUp>
-          <SectionLabel text="Results" />
-          <h2
-            className="font-heading font-light mb-10"
-            style={{
-              fontSize: 'clamp(1.6rem, 3vw, 2.5rem)',
-              color: 'var(--text-primary)',
-              lineHeight: 1.15,
-              letterSpacing: '-0.01em'
-            }}>
-
-            Measured Outcomes
-          </h2>
-          <div
-            className="grid grid-cols-2 md:grid-cols-4 gap-px"
-            style={{
-              backgroundColor: 'var(--border-subtle)'
-            }}>
-
-            {project.results.map((r) =>
-            <div
-              key={r.label}
-              className="flex flex-col gap-3 p-8"
-              style={{
-                backgroundColor: 'var(--bg-card)'
-              }}>
-
-                <span
-                className="font-heading font-light"
-                style={{
-                  fontSize: 'clamp(1.5rem, 2.5vw, 2.2rem)',
-                  color: 'var(--accent-gold)',
-                  lineHeight: 1,
-                  letterSpacing: '-0.02em'
-                }}>
-
-                  {r.value}
-                </span>
-                <span
-                className="font-body text-xs uppercase"
-                style={{
-                  color: 'var(--text-tertiary)',
-                  letterSpacing: '0.15em'
-                }}>
-
-                  {r.label}
-                </span>
-              </div>
             )}
           </div>
         </FadeUp>

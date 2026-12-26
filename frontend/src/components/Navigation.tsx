@@ -108,9 +108,14 @@ export function Navigation() {
               style={{
                 color: 'var(--accent-gold)'
               }}
-              aria-label="Return to top">
+              aria-label="Sam Mochache — return to top">
 
-              A.R.
+              <span className="flex flex-col items-start leading-tight">
+                <span>Sam Mochache</span>
+                <span className="font-body text-[9px] uppercase tracking-[0.3em] mt-1" style={{ color: 'var(--text-secondary)' }}>
+                  Digital Architect
+                </span>
+              </span>
             </button>
 
             {/* Desktop Nav Links */}

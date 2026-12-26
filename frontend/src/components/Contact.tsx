@@ -155,8 +155,7 @@ export function Contact() {
                 }}>
 
                 All communications are handled with strict confidentiality.
-                Inquiries are reviewed personally and responded to within 48
-                hours.
+                Inquiries are reviewed personally.
               </p>
             </motion.div>
           </motion.div>
@@ -217,8 +216,7 @@ export function Contact() {
                   color: 'var(--text-secondary)'
                 }}>
 
-                  Your inquiry has been received. You will hear back within 48
-                  hours. Discretion guaranteed.
+                  Your inquiry has been received. Thank you for getting in touch.
                 </p>
               </motion.div> :
 
@@ -364,7 +362,7 @@ export function Contact() {
                     color: 'var(--text-tertiary)'
                   }}>
 
-                    Response within 48 hours. Discretion guaranteed.
+                    Thank you for reaching out.
                   </p>
                 </div>
               </form>
