@@ -26,14 +26,14 @@ const capabilities: Capability[] = [
   icon: <CreditCardIcon size={20} />,
   title: 'Secure Payment Architecture',
   description:
-  'End-to-end payment systems with institutional-grade security protocols. PCI DSS compliant, multi-currency, fraud-resistant by design.'
+  'Payment workflows designed with security, reliability, and careful handling of sensitive transaction data.'
 },
 {
   number: '03',
   icon: <ZapIcon size={20} />,
   title: 'High-Performance Web Platforms',
   description:
-  'Sub-second load times, 99.99% uptime, engineered for peak demand. Platforms that perform when the stakes are highest.'
+  'Responsive web platforms built with attention to performance, maintainability, and dependable operation.'
 },
 {
   number: '04',
@@ -47,7 +47,7 @@ const capabilities: Capability[] = [
   icon: <CloudIcon size={20} />,
   title: 'Infrastructure & Cloud Strategy',
   description:
-  'Multi-cloud architectures built for longevity, cost efficiency, and zero single points of failure. Infrastructure as a competitive advantage.'
+  'Cloud infrastructure planned around maintainability, operational resilience, and sensible resource use.'
 }];
 
 interface CapabilityCardProps {
