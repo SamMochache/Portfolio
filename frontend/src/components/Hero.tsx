@@ -190,7 +190,7 @@ export function Hero() {
               letterSpacing: '0.3em'
             }}>
 
-            Software Engineer · AI · Cybersecurity
+            Digital Architect
           </motion.p>
 
           {/* H1 */}
@@ -203,7 +203,18 @@ export function Hero() {
               letterSpacing: '-0.02em'
             }}>
 
-            Sam Mochache
+            Engineering Digital
+            <br />
+            Infrastructure for
+            <br />
+            <span
+              style={{
+                color: 'var(--accent-gold)',
+                fontStyle: 'italic'
+              }}>
+
+              the Exceptional.
+            </span>
           </motion.h1>
 
           {/* Subheading */}
@@ -214,7 +225,9 @@ export function Hero() {
               color: 'var(--text-secondary)'
             }}>
 
-            I build software, intelligent applications, and secure digital systems.
+            Precision-built systems. Scalable architecture.
+            <br />
+            Private execution.
           </motion.p>
 
           {/* CTA */}
