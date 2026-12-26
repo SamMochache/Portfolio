@@ -4,7 +4,7 @@ const pillars = [
 {
   title: 'Longevity Over Trend',
   description:
-  'Built to last decades, not quarters. Every architectural decision is made with the long arc in mind.'
+  'Built for long-term maintainability, not short-lived trends. Every architectural decision considers the long arc.'
 },
 {
   title: 'Security as Foundation',
