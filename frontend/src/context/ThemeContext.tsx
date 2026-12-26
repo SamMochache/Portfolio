@@ -5,17 +5,17 @@ interface ThemeContextValue {
   toggleTheme: () => void;
 }
 const ThemeContext = createContext<ThemeContextValue>({
-  theme: 'dark',
+  theme: 'light',
   toggleTheme: () => {}
 });
 interface ThemeProviderProps {
   children: React.ReactNode;
 }
 export function ThemeProvider({ children }: ThemeProviderProps) {
-  const [theme, setTheme] = useState<Theme>('dark');
+  const [theme, setTheme] = useState<Theme>('light');
   useEffect(() => {
     const stored = localStorage.getItem('portfolio-theme') as Theme | null;
-    const initial = stored === 'light' ? 'light' : 'dark';
+    const initial = stored === 'dark' ? 'dark' : 'light';
     setTheme(initial);
     applyTheme(initial);
   }, []);
