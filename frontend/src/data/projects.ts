@@ -100,7 +100,7 @@ export const PROJECTS: Project[] = [
   overview:
   'A bespoke automation platform built for a private equity-backed holding company managing portfolio companies. The system unified data from disparate enterprise systems, automated manual workflows, and delivered a single operational intelligence dashboard to the executive team.',
   challenge:
-  'The holding company was operating with a operations team manually reconciling data across Salesforce, SAP, custom ERPs, and other systems. Monthly reporting took extended periods. Critical decisions were being made on data that was out of date.',
+  'The holding company was operating with an operations team manually reconciling data across Salesforce, SAP, custom ERPs, and other systems. Monthly reporting took extended periods. Critical decisions were being made on data that was out of date.',
   solution:
   'Designed an event-driven integration layer using a hub-and-spoke architecture, with AI-powered data normalization to handle schema inconsistencies across legacy systems. Built a natural language reporting interface that allows executives to query operational data in plain English.',
   architecture: [
