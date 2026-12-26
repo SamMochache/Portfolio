@@ -35,7 +35,7 @@ export function Footer() {
               letterSpacing: '0.15em'
             }}>
 
-            A.R.
+            Sam Mochache
           </span>
 
           {/* Tagline */}
@@ -66,7 +66,7 @@ export function Footer() {
               letterSpacing: '0.1em'
             }}>
 
-            © {year} A.R. All rights reserved.
+            © {year} Sam Mochache. All rights reserved.
           </p>
         </motion.div>
       </div>
