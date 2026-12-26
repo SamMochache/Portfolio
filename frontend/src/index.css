@@ -10,6 +10,24 @@
 
 :root,
 .light {
+  color-scheme: light;
+  --bg-primary: #F8F6F1;
+  --bg-secondary: #F2EFE8;
+  --bg-card: #EDEAE2;
+  --bg-elevated: #E8E4DB;
+  --text-primary: #1A1A1A;
+  --text-secondary: #4A4540;
+  --text-tertiary: #8A8480;
+  --accent-gold: #8B6914;
+  --accent-gold-muted: #C9A96E;
+  --accent-platinum: #2C2C2C;
+  --border-subtle: rgba(60, 50, 30, 0.08);
+  --border-medium: rgba(60, 50, 30, 0.15);
+  --font-heading: 'Cormorant Garamond', Georgia, serif;
+  --font-body: 'DM Sans', system-ui, sans-serif;
+}
+.dark {
+  color-scheme: dark;
   --bg-primary: #0B0B0F;
   --bg-secondary: #111118;
   --bg-card: #16161E;
@@ -22,22 +40,6 @@
   --accent-platinum: #E8E4DC;
   --border-subtle: rgba(200, 190, 170, 0.08);
   --border-medium: rgba(200, 190, 170, 0.15);
-  --font-heading: 'Cormorant Garamond', Georgia, serif;
-  --font-body: 'DM Sans', system-ui, sans-serif;
-}
-.dark {
-  --bg-primary: #0B0B0F;
-  --bg-secondary: #F2EFE8;
-  --bg-card: #EDEAE2;
-  --bg-elevated: #E8E4DB;
-  --text-primary: #1A1A1A;
-  --text-secondary: #4A4540;
-  --text-tertiary: #8A8480;
-  --accent-gold: #8B6914;
-  --accent-gold-muted: #C9A96E;
-  --accent-platinum: #2C2C2C;
-  --border-subtle: rgba(60, 50, 30, 0.08);
-  --border-medium: rgba(60, 50, 30, 0.15);
 }
 /* ============================================
    BASE STYLES
