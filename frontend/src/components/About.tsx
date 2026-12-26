@@ -1,4 +1,4 @@
-import React, { useRef, Children, lazy } from 'react';
+import React, { useRef } from 'react';
 import { motion, useInView } from 'framer-motion';
 import { useTheme } from '../context/ThemeContext';
 const PORTRAIT_URL = "/Sam_Mochache.png";
