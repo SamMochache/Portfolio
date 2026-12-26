@@ -62,16 +62,16 @@ export const PROJECTS: Project[] = [
   metrics: [],
 
   overview:
-  'A payment orchestration layer built for a fintech operating at global scale. The system routes transactions across multiple payment processors and currencies, and maintains PCI DSS Level 1 compliance — all while delivering sub-second authorization times.',
+  'A payment orchestration layer built for a fintech operating at global scale. The system routes transactions across multiple payment processors and currencies, with an emphasis on secure transaction handling and reliable authorization workflows.',
   challenge:
-  'Processing payments across international markets requires navigating a labyrinth of local regulations, currency conversion risks, processor reliability variances, and fraud patterns that differ dramatically by region. The previous system had a single point of failure that caused a 4-hour outage costing significant financial losses.',
+  'Processing payments across international markets requires navigating a labyrinth of local regulations, currency conversion risks, processor reliability variances, and fraud patterns that differ dramatically by region. The previous system had a single point of failure that caused a prolonged service outage and business disruption.',
   solution:
   'Engineered a multi-processor orchestration layer with intelligent routing based on real-time processor health, transaction cost optimization, and regional fraud pattern recognition. Implemented a circuit breaker pattern that automatically reroutes traffic when processor degradation is detected.',
   architecture: [
   'Multi-processor routing with real-time health scoring',
   'ML-based fraud detection with low-latency inference',
   'Circuit breaker pattern with automatic failover',
-  'PCI DSS Level 1 compliant data vault',
+  'Secure payment data vault with controlled access',
   'Idempotent transaction processing with exactly-once semantics',
   'Real-time FX rate engine with hedging support'],
 
