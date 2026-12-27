@@ -58,7 +58,6 @@ export const PROJECTS: Project[] = [
     slug: 'agentforge-ai',
     title: 'AgentForge AI — Business Knowledge Assistant',
     category: 'Applied AI',
-    externalUrl: 'https://github.com/SamMochache',
     tags: ['AI', 'RAG', 'Knowledge retrieval', 'Python'],
     shortDescription: 'A retrieval-augmented chatbot project exploring how businesses can make their own information easier to search and use.',
     overview: 'AgentForge AI is a project exploring retrieval-augmented generation for business knowledge. It is intended to let users ask questions against a defined body of business information instead of relying only on a general-purpose model.',
@@ -71,7 +70,7 @@ export const PROJECTS: Project[] = [
       'Conversational interface for asking questions',
       'A project focused on practical business use cases'
     ],
-    techStack: ['Python', 'Retrieval-augmented generation', 'Large language models']
+    techStack: ['Retrieval-augmented generation', 'Knowledge retrieval', 'Large language models']
   },
   {
     slug: 'stemforge',
