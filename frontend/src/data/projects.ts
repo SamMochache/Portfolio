@@ -58,7 +58,7 @@ export const PROJECTS: Project[] = [
     slug: 'agentforge-ai',
     title: 'AgentForge AI — Business Knowledge Assistant',
     category: 'Applied AI',
-    tags: ['AI', 'RAG', 'Knowledge retrieval', 'Python'],
+    tags: ['AI', 'RAG', 'Knowledge retrieval'],
     shortDescription: 'A retrieval-augmented chatbot project exploring how businesses can make their own information easier to search and use.',
     overview: 'AgentForge AI is a project exploring retrieval-augmented generation for business knowledge. It is intended to let users ask questions against a defined body of business information instead of relying only on a general-purpose model.',
     challenge: 'Useful business knowledge is often spread across documents and internal resources. Finding the right information can take time, and generic AI answers are not sufficient when responses need to be grounded in an organisation’s own material.',
