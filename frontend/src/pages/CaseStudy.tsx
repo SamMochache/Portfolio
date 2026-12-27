@@ -294,6 +294,20 @@ export function CaseStudy() {
             {project.shortDescription}
           </motion.p>
 
+          {project.externalUrl && (
+            <motion.a
+              href={project.externalUrl}
+              target="_blank"
+              rel="noreferrer"
+              className="inline-flex items-center gap-2 font-body text-[10px] uppercase tracking-[0.18em] transition-colors duration-300"
+              style={{ color: 'var(--accent-gold)' }}
+              initial={{ opacity: 0, y: 10 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.6, delay: 0.35, ease }}
+            >
+              Visit project / source <ArrowLeftIcon size={12} style={{ transform: 'rotate(135deg)' }} />
+            </motion.a>
+          )}
         </div>
       </section>
 
@@ -311,7 +325,7 @@ export function CaseStudy() {
                 lineHeight: 1.2
               }}>
 
-              The Engagement
+              Project context
             </h2>
             <p
               className="font-body font-light text-base leading-relaxed"
@@ -492,7 +506,7 @@ export function CaseStudy() {
                   color: 'var(--text-primary)'
                 }}>
 
-                Interested in a similar engagement?
+                Working on a similar problem?
               </p>
               <p
                 className="font-body font-light text-sm"
@@ -500,7 +514,7 @@ export function CaseStudy() {
                   color: 'var(--text-tertiary)'
                 }}>
 
-                Engagements are selective. Serious inquiries only.
+                I’m interested in thoughtful technical problems and useful products.
               </p>
             </div>
             <button
