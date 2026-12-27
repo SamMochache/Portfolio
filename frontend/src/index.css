@@ -5,7 +5,7 @@
 @import 'tailwindcss/utilities';
 
 /* ============================================
-   CSS CUSTOM PROPERTIES — THEME TOKENS
+   THEME TOKENS
    ============================================ */
 
 :root,
@@ -26,6 +26,7 @@
   --font-heading: 'Cormorant Garamond', Georgia, serif;
   --font-body: 'DM Sans', system-ui, sans-serif;
 }
+
 .dark {
   color-scheme: dark;
   --bg-primary: #0B0B0F;
@@ -41,6 +42,7 @@
   --border-subtle: rgba(200, 190, 170, 0.08);
   --border-medium: rgba(200, 190, 170, 0.15);
 }
+
 /* ============================================
    BASE STYLES
    ============================================ */
@@ -48,8 +50,11 @@
 html {
   scroll-behavior: smooth;
   font-family: var(--font-body);
+  scroll-padding-top: 6rem;
 }
+
 body {
+  margin: 0;
   background-color: var(--bg-primary);
   color: var(--text-primary);
   font-family: var(--font-body);
@@ -58,12 +63,33 @@ body {
   -moz-osx-font-smoothing: grayscale;
   transition: background-color 0.4s ease, color 0.4s ease;
 }
-/* Hide default cursor on desktop */
+
+/* Keep the custom pointer limited to devices that can actually hover. */
 @media (pointer: fine) {
   *, *::before, *::after {
     cursor: none !important;
   }
 }
+
+/* Theme changes are intentionally limited to visual surfaces.
+   Avoid a universal transition rule: it can compete with Framer Motion's
+   transform/opacity animations and create sluggish interactions. */
+body,
+nav,
+section,
+article,
+footer,
+aside,
+button,
+a,
+input,
+textarea,
+select {
+  transition-property: background-color, border-color, color, box-shadow;
+  transition-duration: 0.35s;
+  transition-timing-function: ease;
+}
+
 /* ============================================
    CUSTOM SCROLLBAR
    ============================================ */
@@ -83,11 +109,11 @@ body {
   background: var(--accent-gold);
   opacity: 1;
 }
-/* Firefox */
 * {
   scrollbar-width: thin;
   scrollbar-color: var(--accent-gold) var(--bg-primary);
 }
+
 /* ============================================
    TYPOGRAPHY UTILITIES
    ============================================ */
@@ -98,32 +124,36 @@ body {
 .font-body {
   font-family: var(--font-body);
 }
+
 /* ============================================
-   SELECTION STYLE
+   SELECTION & FOCUS
    ============================================ */
 
 ::selection {
   background: rgba(201, 169, 110, 0.2);
   color: var(--text-primary);
 }
-/* ============================================
-   FOCUS STYLES (WCAG)
-   ============================================ */
 
 :focus-visible {
   outline: 1px solid var(--accent-gold);
   outline-offset: 3px;
 }
+
 /* ============================================
-   SMOOTH THEME TRANSITION
+   MOTION ACCESSIBILITY
    ============================================ */
 
-*, *::before, *::after {
-  transition-property: background-color, border-color, color;
-  transition-duration: 0.4s;
-  transition-timing-function: ease;
-}
-/* Override for motion elements — don't interfere with Framer Motion */
-[data-framer-motion] {
-  transition: none;
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
 }
