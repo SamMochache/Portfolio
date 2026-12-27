@@ -1,6 +1,8 @@
 export interface Project {
   slug: string;
   title: string;
+  category: string;
+  externalUrl?: string;
   tags: string[];
   shortDescription: string;
   overview: string;
@@ -11,105 +13,83 @@ export interface Project {
 }
 
 export const PROJECTS: Project[] = [
-{
-  slug: 'wealth-platform',
-  title: 'Private Wealth Management Platform',
-  tags: ['FinTech', 'Security', 'Scale'],
-  shortDescription:
-  'End-to-end wealth management platform with real-time portfolio analytics, encrypted client communications, and institutional-grade security.',
-  overview:
-  'A comprehensive private wealth management platform engineered for a family office managing assets across its operating regions. The system required absolute data sovereignty, real-time analytics, and a client-facing interface that communicated trust and precision.',
-  challenge:
-  'The client operated across multiple jurisdictions with conflicting regulatory requirements, legacy data in different formats, and a security posture that demanded zero-trust architecture from day one. Existing solutions were either too rigid for their bespoke needs or insufficiently secure for the sensitivity of the data involved.',
-  solution:
-  'Designed a modular, event-driven architecture with jurisdiction-aware data routing, end-to-end encryption at rest and in transit, and a real-time analytics engine built on a CQRS pattern. The client portal was engineered for responsive performance under demanding workloads.',
-  architecture: [
-  'Zero-trust network architecture with mTLS between all services',
-  'Event-sourced data model with immutable audit trail',
-  'Real-time portfolio valuation engine with WebSocket streaming',
-  'Jurisdiction-aware data residency routing',
-  'Encrypted client communication layer with key rotation',
-  'Multi-region active-active deployment to improve availability and resilience'],
-
-  techStack: [
-  'TypeScript',
-  'Node.js',
-  'PostgreSQL',
-  'Redis',
-  'Kubernetes',
-  'AWS',
-  'WebSockets',
-  'Stripe']
-
-},
-{
-  slug: 'payment-infrastructure',
-  title: 'Global Payment Infrastructure',
-  tags: ['Payments', 'Architecture', 'Compliance'],
-  shortDescription:
-  'Multi-currency payment orchestration layer handling complex routing, fraud detection, and regulatory compliance across jurisdictions.',
-  metrics: [],
-
-  overview:
-  'A payment orchestration layer built for a fintech operating at global scale. The system routes transactions across multiple payment processors and currencies, with an emphasis on secure transaction handling and reliable authorization workflows.',
-  challenge:
-  'Processing payments across international markets requires navigating a labyrinth of local regulations, currency conversion risks, processor reliability variances, and fraud patterns that differ dramatically by region. The previous system had a single point of failure that caused a prolonged service outage and business disruption.',
-  solution:
-  'Engineered a multi-processor orchestration layer with intelligent routing based on real-time processor health, transaction cost optimization, and regional fraud pattern recognition. Implemented a circuit breaker pattern that automatically reroutes traffic when processor degradation is detected.',
-  architecture: [
-  'Multi-processor routing with real-time health scoring',
-  'ML-based fraud detection with low-latency inference',
-  'Circuit breaker pattern with automatic failover',
-  'Secure payment data vault with controlled access',
-  'Idempotent transaction processing with exactly-once semantics',
-  'Real-time FX rate engine with hedging support'],
-
-  results: [],
-
-  techStack: [
-  'Go',
-  'PostgreSQL',
-  'Kafka',
-  'Redis',
-  'Kubernetes',
-  'GCP',
-  'Stripe',
-  'Adyen',
-  'Braintree']
-
-},
-{
-  slug: 'automation-suite',
-  title: 'Enterprise Automation Suite',
-  tags: ['AI', 'Automation', 'Efficiency'],
-  shortDescription:
-  'AI-powered workflow automation connecting disparate enterprise systems, eliminating operational bottlenecks and compounding efficiency gains.',
-  metrics: [],
-
-  overview:
-  'A bespoke automation platform built for a private equity-backed holding company managing portfolio companies. The system unified data from disparate enterprise systems, automated manual workflows, and delivered a single operational intelligence dashboard to the executive team.',
-  challenge:
-  'The holding company was operating with an operations team manually reconciling data across Salesforce, SAP, custom ERPs, and other systems. Monthly reporting took extended periods. Critical decisions were being made on data that was out of date.',
-  solution:
-  'Designed an event-driven integration layer using a hub-and-spoke architecture, with AI-powered data normalization to handle schema inconsistencies across legacy systems. Built a natural language reporting interface that allows executives to query operational data in plain English.',
-  architecture: [
-  'Event-driven integration hub with system connectors',
-  'AI-powered schema normalization and data reconciliation',
-  'Natural language query interface over operational data',
-  'Automated anomaly detection with executive alerting',
-  'Real-time operational dashboard with drill-down capability',
-  'Audit trail and change management for all automated actions'],
-
-  results: [],
-
-  techStack: [
-  'Python',
-  'TypeScript',
-  'PostgreSQL',
-  'Apache Kafka',
-  'OpenAI',
-  'Kubernetes',
-  'AWS',
-  'React']
-
-}];
+  {
+    slug: 'key-school-platform',
+    title: 'KEY — School Operations Platform',
+    category: 'Education technology',
+    externalUrl: 'https://github.com/SamMochache/key',
+    tags: ['EdTech', 'Django', 'Education', 'Platform'],
+    shortDescription: 'A modular school platform bringing academics, assessments, attendance, enrollment, timetables and student records into one connected system.',
+    overview: 'KEY is an ongoing school-management platform designed around the day-to-day workflows of schools. Its domain areas include academics, assessments, attendance, enrollment, lessons, parent and teacher workflows, student portfolios, school administration and timetabling.',
+    challenge: 'School operations span many connected activities. When student records, attendance, assessment, classroom planning and communication are handled in disconnected workflows, staff have to move between systems and information becomes harder to maintain consistently.',
+    solution: 'The project is structured as a Django application with separate domain-focused apps, backed by PostgreSQL. The implementation is being developed iteratively, with attention to role-aware workflows, clear data boundaries and a foundation that can support real school operations.',
+    architecture: [
+      'Django application organised into distinct domain apps',
+      'Academic, assessment, attendance and enrollment workflows',
+      'Separate areas for students, teachers, parents and school administration',
+      'Timetabling, lessons and student portfolio functionality',
+      'PostgreSQL database hosted on Neon',
+      'Deployment workflow using Vercel'
+    ],
+    techStack: ['Python', 'Django', 'PostgreSQL', 'Neon', 'Vercel']
+  },
+  {
+    slug: 'spare-business-platform',
+    title: 'SPARE — POS & Inventory Platform',
+    category: 'Business systems',
+    externalUrl: 'https://github.com/SamMochache/SPARE',
+    tags: ['POS', 'Inventory', 'Django', 'Business systems'],
+    shortDescription: 'A business operations system bringing point-of-sale workflows, inventory, suppliers, branches and customer account records together.',
+    overview: 'SPARE is an independent business software project focused on the operational workflows of a parts and retail business. The system is being developed around sales, stock, supplier records, branch operations and customer account activity.',
+    challenge: 'Small and growing businesses need a dependable view of what they sell, what stock they hold, who supplies it and how customer balances change. These workflows become difficult to reconcile when sales and inventory records are fragmented.',
+    solution: 'The project uses a Django backend and PostgreSQL database to bring core business records and transactions into a structured application. Current work includes point-of-sale flows, inventory and supplier records, branch context, customer account entries and manual M-Pesa transaction-code capture.',
+    architecture: [
+      'Django backend with domain-focused application modules',
+      'Point-of-sale and sales transaction workflows',
+      'Inventory records with branch context',
+      'Supplier and product catalogue management',
+      'Customer account and ledger functionality',
+      'Manual M-Pesa transaction reference capture',
+      'PostgreSQL database hosted on Neon'
+    ],
+    techStack: ['Python 3.13', 'Django 5.2', 'PostgreSQL', 'Neon']
+  },
+  {
+    slug: 'agentforge-ai',
+    title: 'AgentForge AI — Business Knowledge Assistant',
+    category: 'Applied AI',
+    externalUrl: 'https://github.com/SamMochache',
+    tags: ['AI', 'RAG', 'Knowledge retrieval', 'Python'],
+    shortDescription: 'A retrieval-augmented chatbot project exploring how businesses can make their own information easier to search and use.',
+    overview: 'AgentForge AI is a project exploring retrieval-augmented generation for business knowledge. It is intended to let users ask questions against a defined body of business information instead of relying only on a general-purpose model.',
+    challenge: 'Useful business knowledge is often spread across documents and internal resources. Finding the right information can take time, and generic AI answers are not sufficient when responses need to be grounded in an organisation’s own material.',
+    solution: 'The project explores a retrieval-first approach: retrieve relevant source material and use it as context for generated responses. The emphasis is on making answers more relevant to the business knowledge provided to the system.',
+    architecture: [
+      'Retrieval-augmented generation workflow',
+      'Business knowledge as the grounding source for responses',
+      'Context retrieval before answer generation',
+      'Conversational interface for asking questions',
+      'A project focused on practical business use cases'
+    ],
+    techStack: ['Python', 'Retrieval-augmented generation', 'Large language models']
+  },
+  {
+    slug: 'stemforge',
+    title: 'STEMForge — Technology Education Initiative',
+    category: 'Education & entrepreneurship',
+    externalUrl: 'https://www.stemforge.co.ke',
+    tags: ['AI literacy', 'Robotics', 'Coding', 'Entrepreneurship'],
+    shortDescription: 'A school-focused initiative helping young people move from consuming technology to building, questioning and improving it.',
+    overview: 'STEMForge is a Kenyan education initiative focused on practical technology learning for young people. Its pillars include coding, robotics, artificial intelligence and entrepreneurship, with an emphasis on learning through building and experimentation.',
+    challenge: 'Many learners encounter technology mainly as consumers. They need accessible opportunities to experiment with complex ideas, build practical projects, learn from mistakes and develop confidence in their ability to create technology.',
+    solution: 'STEMForge is being developed around hands-on, school-oriented learning experiences. The approach breaks down complex technologies into accessible activities and gives learners opportunities to experiment, solve problems and develop their own ideas.',
+    architecture: [
+      'School-focused education and partnership model',
+      'Coding, robotics, AI and entrepreneurship learning pillars',
+      'Practical, project-based learning approach',
+      'AI literacy and responsible technology themes',
+      'Programme communication and information at stemforge.co.ke'
+    ],
+    techStack: ['Technology education', 'AI literacy', 'Robotics', 'Project-based learning']
+  }
+];
