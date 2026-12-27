@@ -1,4 +1,5 @@
-import React, { useRef, Children } from 'react';
+import React, { useRef } from 'react';
+import { MapPin } from 'lucide-react';
 import { motion, useScroll, useTransform } from 'framer-motion';
 function AnimatedGrid() {
   return (
@@ -190,7 +191,13 @@ export function Hero() {
               letterSpacing: '0.3em'
             }}>
 
-            Digital Architect
+            <span className="inline-flex items-center gap-2">
+              Digital Architect
+              <span className="w-6 h-px" style={{ backgroundColor: 'var(--border-medium)' }} />
+              <span className="inline-flex items-center gap-1.5" style={{ color: 'var(--text-tertiary)', letterSpacing: '0.18em' }}>
+                <MapPin size={11} /> Nairobi
+              </span>
+            </span>
           </motion.p>
 
           {/* H1 */}

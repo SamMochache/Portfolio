@@ -157,3 +157,371 @@ select {
     transition-duration: 0.01ms !important;
   }
 }
+
+
+/* ============================================
+   EDITORIAL FINISH — premium visual refinement
+   Preserves the existing content, palette and themes.
+   ============================================ */
+
+:root {
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+  --shadow-soft: 0 18px 50px rgba(25, 20, 12, 0.055);
+}
+
+.dark {
+  --shadow-soft: 0 22px 60px rgba(0, 0, 0, 0.24);
+}
+
+html {
+  scroll-padding-top: 7rem;
+}
+
+body {
+  text-rendering: optimizeLegibility;
+}
+
+/* A quiet architectural glow gives the opening screen more depth. */
+#hero::after {
+  content: "";
+  position: absolute;
+  width: min(58vw, 760px);
+  aspect-ratio: 1;
+  right: -12%;
+  top: 12%;
+  border-radius: 50%;
+  pointer-events: none;
+  background: radial-gradient(circle, rgba(201, 169, 110, 0.075), transparent 68%);
+  filter: blur(8px);
+  opacity: 0.9;
+}
+
+.dark #hero::after {
+  background: radial-gradient(circle, rgba(201, 169, 110, 0.11), transparent 68%);
+}
+
+#hero h1 {
+  text-wrap: balance;
+}
+
+#hero a[href="#contact"] {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  transition: color 350ms var(--ease-editorial), border-color 350ms ease,
+    background-color 350ms ease, box-shadow 350ms ease;
+}
+
+#hero a[href="#contact"]::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: var(--accent-gold);
+  transform: translateY(102%);
+  transition: transform 450ms var(--ease-editorial);
+}
+
+#hero a[href="#contact"]:hover::before,
+#hero a[href="#contact"]:focus-visible::before {
+  transform: translateY(0);
+}
+
+#hero a[href="#contact"]:hover {
+  box-shadow: 0 10px 28px rgba(139, 105, 20, 0.13);
+}
+
+/* Alternating section rhythm: subtle shifts, not a new colour scheme. */
+#about,
+#work,
+#contact {
+  position: relative;
+}
+
+#about::before,
+#work::before,
+#contact::before {
+  content: "";
+  display: block;
+  width: min(100% - 3rem, 1280px);
+  height: 1px;
+  margin: 0 auto;
+  background: linear-gradient(90deg, transparent, var(--border-medium), transparent);
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+#about img {
+  transition: filter 650ms var(--ease-editorial), box-shadow 650ms ease,
+    transform 900ms var(--ease-editorial);
+}
+
+#about .group:hover img {
+  transform: scale(1.012);
+}
+
+#capabilities article {
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 0 0 rgba(0, 0, 0, 0);
+  transition: background-color 400ms ease, border-color 400ms ease,
+    box-shadow 500ms var(--ease-editorial);
+}
+
+#capabilities article::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 2px;
+  background: linear-gradient(90deg, var(--accent-gold), transparent 75%);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 550ms var(--ease-editorial);
+}
+
+#capabilities article:hover {
+  box-shadow: var(--shadow-soft);
+}
+
+#capabilities article:hover::after {
+  transform: scaleX(1);
+}
+
+#capabilities article > div:first-of-type {
+  transition: transform 450ms var(--ease-editorial);
+}
+
+#capabilities article:hover > div:first-of-type {
+  transform: translateY(-3px);
+}
+
+/* Selected work becomes an editorial, asymmetrical project index. */
+#work > .max-w-7xl > div:last-child {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: 1px;
+  background: var(--border-subtle) !important;
+  align-items: stretch;
+}
+
+#work > .max-w-7xl > div:last-child > article {
+  grid-column: span 6;
+  min-height: 285px;
+  display: flex;
+  align-items: flex-start;
+  padding: clamp(1.6rem, 3vw, 2.75rem);
+  border: 1px solid var(--border-subtle);
+  border-left: 1px solid var(--border-subtle) !important;
+  background: var(--bg-card) !important;
+  box-shadow: none;
+  transition: background-color 450ms ease, border-color 450ms ease,
+    box-shadow 500ms var(--ease-editorial);
+}
+
+#work > .max-w-7xl > div:last-child > article:nth-child(3n + 1) {
+  grid-column: span 7;
+}
+
+#work > .max-w-7xl > div:last-child > article:nth-child(3n + 2) {
+  grid-column: span 5;
+}
+
+#work > .max-w-7xl > div:last-child > article:nth-child(3n) {
+  grid-column: span 12;
+  min-height: 230px;
+}
+
+#work > .max-w-7xl > div:last-child > article:hover {
+  background: var(--bg-elevated) !important;
+  border-color: var(--border-medium);
+  box-shadow: var(--shadow-soft);
+  z-index: 1;
+}
+
+#work article h3 {
+  max-width: 18ch;
+  text-wrap: balance;
+}
+
+#work article button {
+  position: relative;
+  padding-bottom: 5px !important;
+}
+
+#work article button::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  height: 1px;
+  width: 100%;
+  background: currentColor;
+  transform: scaleX(0.25);
+  transform-origin: left;
+  transition: transform 400ms var(--ease-editorial);
+}
+
+#work article:hover button::after,
+#work article button:focus-visible::after {
+  transform: scaleX(1);
+}
+
+/* A more gallery-like pause around the philosophy statement. */
+#philosophy blockquote {
+  padding-left: clamp(0rem, 3vw, 2.5rem);
+  border-left: 1px solid var(--accent-gold);
+}
+
+#philosophy blockquote p {
+  max-width: 26ch;
+  text-wrap: pretty;
+}
+
+#philosophy .grid > div {
+  padding-top: 1.1rem;
+  border-top: 1px solid var(--border-medium);
+  transition: border-color 400ms ease;
+}
+
+#philosophy .grid > div:hover {
+  border-color: var(--accent-gold);
+}
+
+/* Contact is treated as a considered, private enquiry panel. */
+#contact form {
+  position: relative;
+  padding: clamp(1.5rem, 4vw, 3rem);
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-subtle);
+  box-shadow: var(--shadow-soft);
+}
+
+#contact form input,
+#contact form textarea {
+  transition: border-color 300ms ease, background-color 300ms ease,
+    box-shadow 300ms ease;
+}
+
+#contact form input:focus,
+#contact form textarea:focus {
+  border-color: var(--accent-gold) !important;
+  box-shadow: 0 1px 0 var(--accent-gold);
+}
+
+#contact form button[type="button"]:not(:disabled),
+#contact form button[type="submit"] {
+  transition: color 350ms ease, background-color 350ms ease,
+    border-color 350ms ease, transform 350ms var(--ease-editorial);
+}
+
+#contact form button[type="button"]:not(:disabled):hover,
+#contact form button[type="submit"]:hover {
+  background: var(--accent-gold) !important;
+  color: var(--bg-primary) !important;
+  transform: translateY(-2px);
+}
+
+footer {
+  position: relative;
+}
+
+footer::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 50%;
+  width: 72px;
+  height: 1px;
+  transform: translateX(-50%);
+  background: var(--accent-gold);
+  opacity: 0.55;
+}
+
+a,
+button {
+  -webkit-tap-highlight-color: transparent;
+}
+
+@media (max-width: 767px) {
+  #hero::after {
+    width: 95vw;
+    right: -48%;
+    top: 24%;
+  }
+
+  #work > .max-w-7xl > div:last-child {
+    display: flex;
+    flex-direction: column;
+    gap: 1px;
+  }
+
+  #work > .max-w-7xl > div:last-child > article,
+  #work > .max-w-7xl > div:last-child > article:nth-child(3n + 1),
+  #work > .max-w-7xl > div:last-child > article:nth-child(3n + 2),
+  #work > .max-w-7xl > div:last-child > article:nth-child(3n) {
+    min-height: 0;
+    padding: 1.6rem;
+  }
+
+  #contact form {
+    padding: 1.35rem;
+  }
+
+  #philosophy blockquote {
+    padding-left: 1.1rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #hero::after,
+  #capabilities article,
+  #capabilities article::after,
+  #about img,
+  #work article,
+  #work article button::after,
+  #philosophy .grid > div,
+  #contact form button {
+    transition: none !important;
+  }
+
+  #about .group:hover img,
+  #contact form button:hover {
+    transform: none !important;
+  }
+}
+
+
+/* Navigation micro-interactions */
+nav[class~="fixed"][class~="top-0"] button:not([aria-label*="mode"]):not([aria-label*="menu"]) {
+  position: relative;
+}
+
+nav[class~="fixed"][class~="top-0"] [class*="md:flex"] button::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -8px;
+  height: 1px;
+  background: var(--accent-gold);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 350ms var(--ease-editorial);
+}
+
+nav[class~="fixed"][class~="top-0"] [class*="md:flex"] button:hover::after,
+nav[class~="fixed"][class~="top-0"] [class*="md:flex"] button:focus-visible::after {
+  transform: scaleX(1);
+}
+
+nav[class~="fixed"][class~="top-0"] > div > div > button:first-child {
+  transition: opacity 300ms ease;
+}
+
+nav[class~="fixed"][class~="top-0"] > div > div > button:first-child:hover {
+  opacity: 0.78;
+}
