@@ -500,7 +500,7 @@ nav[class~="fixed"][class~="top-0"] button:not([aria-label*="mode"]):not([aria-l
   position: relative;
 }
 
-nav[class~="fixed"][class~="top-0"] .hidden.md\\:flex button::after {
+nav[class~="fixed"][class~="top-0"] [class*="md:flex"] button::after {
   content: "";
   position: absolute;
   left: 0;
@@ -513,8 +513,8 @@ nav[class~="fixed"][class~="top-0"] .hidden.md\\:flex button::after {
   transition: transform 350ms var(--ease-editorial);
 }
 
-nav[class~="fixed"][class~="top-0"] .hidden.md\\:flex button:hover::after,
-nav[class~="fixed"][class~="top-0"] .hidden.md\\:flex button:focus-visible::after {
+nav[class~="fixed"][class~="top-0"] [class*="md:flex"] button:hover::after,
+nav[class~="fixed"][class~="top-0"] [class*="md:flex"] button:focus-visible::after {
   transform: scaleX(1);
 }
 
