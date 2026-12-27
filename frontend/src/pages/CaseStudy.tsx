@@ -294,20 +294,6 @@ export function CaseStudy() {
             {project.shortDescription}
           </motion.p>
 
-          {project.externalUrl && (
-            <motion.a
-              href={project.externalUrl}
-              target="_blank"
-              rel="noreferrer"
-              className="inline-flex items-center gap-2 font-body text-[10px] uppercase tracking-[0.18em] transition-colors duration-300"
-              style={{ color: 'var(--accent-gold)' }}
-              initial={{ opacity: 0, y: 10 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.6, delay: 0.35, ease }}
-            >
-              Visit project / source <ArrowLeftIcon size={12} style={{ transform: 'rotate(135deg)' }} />
-            </motion.a>
-          )}
         </div>
       </section>
 
@@ -325,7 +311,7 @@ export function CaseStudy() {
                 lineHeight: 1.2
               }}>
 
-              Project context
+              The Engagement
             </h2>
             <p
               className="font-body font-light text-base leading-relaxed"
@@ -396,7 +382,7 @@ export function CaseStudy() {
 
         {/* Architecture */}
         <FadeUp>
-          <SectionLabel text="Implementation" />
+          <SectionLabel text="Architecture" />
           <h2
             className="font-heading font-light mb-10"
             style={{
@@ -406,7 +392,7 @@ export function CaseStudy() {
               letterSpacing: '-0.01em'
             }}>
 
-            How it is structured
+            Key Technical Decisions
           </h2>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
             {project.architecture.map((item, i) =>
@@ -461,7 +447,7 @@ export function CaseStudy() {
 
         {/* Tech Stack */}
         <FadeUp>
-          <SectionLabel text="Technology & focus" />
+          <SectionLabel text="Technology" />
           <h2
             className="font-heading font-light mb-8"
             style={{
@@ -471,7 +457,7 @@ export function CaseStudy() {
               letterSpacing: '-0.01em'
             }}>
 
-            Technology and focus areas
+            Stack & Tools
           </h2>
           <div className="flex flex-wrap gap-3">
             {project.techStack.map((tech) =>
@@ -506,7 +492,7 @@ export function CaseStudy() {
                   color: 'var(--text-primary)'
                 }}>
 
-                Working on a similar problem?
+                Interested in a similar engagement?
               </p>
               <p
                 className="font-body font-light text-sm"
@@ -514,7 +500,7 @@ export function CaseStudy() {
                   color: 'var(--text-tertiary)'
                 }}>
 
-                I’m interested in thoughtful technical problems and useful products.
+                Engagements are selective. Serious inquiries only.
               </p>
             </div>
             <button
