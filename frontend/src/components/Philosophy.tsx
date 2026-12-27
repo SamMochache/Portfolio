@@ -2,19 +2,19 @@ import React, { useRef } from 'react';
 import { motion, useInView, useScroll, useTransform } from 'framer-motion';
 const pillars = [
 {
-  title: 'Clarity Over Complexity',
+  title: 'Longevity Over Trend',
   description:
-  'Choose the simplest architecture that meets the real need, then make it dependable enough to evolve.'
+  'Built for long-term maintainability, not short-lived trends. Every architectural decision considers the long arc.'
 },
 {
-  title: 'Security by Design',
+  title: 'Security as Foundation',
   description:
-  'Treat data protection, access control and safe defaults as part of the design from the beginning.'
+  'Privacy and protection are not features. They are prerequisites — the bedrock upon which everything else is built.'
 },
 {
-  title: 'Useful Over Impressive',
+  title: 'Measurable Impact',
   description:
-  'Build around the people and workflows the software is meant to serve. Technical sophistication matters when it solves a real problem.'
+  'Every architectural decision is justified by business outcomes. Engineering in service of strategy, not the other way around.'
 }];
 
 export function Philosophy() {
@@ -122,9 +122,9 @@ export function Philosophy() {
                 letterSpacing: '-0.01em'
               }}>
 
-              Good software makes difficult things feel simpler. I care about clear systems,
-              careful trade-offs, and technology that earns its place in the
-              way people work.
+              I do not build software. I engineer systems that compound in value
+              — infrastructure that outlasts trends, scales without friction,
+              and operates with the precision of a Swiss mechanism.
             </p>
           </motion.blockquote>
         </div>
