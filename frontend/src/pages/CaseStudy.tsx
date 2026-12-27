@@ -396,7 +396,7 @@ export function CaseStudy() {
 
         {/* Architecture */}
         <FadeUp>
-          <SectionLabel text="Architecture" />
+          <SectionLabel text="Implementation" />
           <h2
             className="font-heading font-light mb-10"
             style={{
@@ -406,7 +406,7 @@ export function CaseStudy() {
               letterSpacing: '-0.01em'
             }}>
 
-            Key Technical Decisions
+            How it is structured
           </h2>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
             {project.architecture.map((item, i) =>
@@ -461,7 +461,7 @@ export function CaseStudy() {
 
         {/* Tech Stack */}
         <FadeUp>
-          <SectionLabel text="Technology" />
+          <SectionLabel text="Technology & focus" />
           <h2
             className="font-heading font-light mb-8"
             style={{
@@ -471,7 +471,7 @@ export function CaseStudy() {
               letterSpacing: '-0.01em'
             }}>
 
-            Stack & Tools
+            Technology and focus areas
           </h2>
           <div className="flex flex-wrap gap-3">
             {project.techStack.map((tech) =>
