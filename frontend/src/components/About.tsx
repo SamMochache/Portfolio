@@ -277,18 +277,6 @@ export function About() {
                 maintainable.
               </p>
             </motion.div>
-            <motion.div variants={itemVariants} className="grid grid-cols-1 sm:grid-cols-2 gap-5 pt-7" style={{ borderTop: '1px solid var(--border-subtle)' }}>
-              <div>
-                <p className="font-body text-[9px] uppercase tracking-[0.2em] mb-2" style={{ color: 'var(--accent-gold)' }}>Education</p>
-                <p className="font-heading text-lg font-light" style={{ color: 'var(--text-primary)' }}>BSc Applied Computing</p>
-                <p className="font-body text-xs mt-1" style={{ color: 'var(--text-tertiary)' }}>KCA University · Information Security & Forensics</p>
-              </div>
-              <div>
-                <p className="font-body text-[9px] uppercase tracking-[0.2em] mb-2" style={{ color: 'var(--accent-gold)' }}>Based in</p>
-                <p className="font-heading text-lg font-light" style={{ color: 'var(--text-primary)' }}>Nairobi, Kenya</p>
-                <p className="font-body text-xs mt-1" style={{ color: 'var(--text-tertiary)' }}>Building for practical, real-world use</p>
-              </div>
-            </motion.div>
           </motion.div>
 
           {/* Right: Portrait */}
