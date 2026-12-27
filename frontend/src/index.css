@@ -493,3 +493,35 @@ button {
     transform: none !important;
   }
 }
+
+
+/* Navigation micro-interactions */
+nav[class~="fixed"][class~="top-0"] button:not([aria-label*="mode"]):not([aria-label*="menu"]) {
+  position: relative;
+}
+
+nav[class~="fixed"][class~="top-0"] .hidden.md\\:flex button::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -8px;
+  height: 1px;
+  background: var(--accent-gold);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 350ms var(--ease-editorial);
+}
+
+nav[class~="fixed"][class~="top-0"] .hidden.md\\:flex button:hover::after,
+nav[class~="fixed"][class~="top-0"] .hidden.md\\:flex button:focus-visible::after {
+  transform: scaleX(1);
+}
+
+nav[class~="fixed"][class~="top-0"] > div > div > button:first-child {
+  transition: opacity 300ms ease;
+}
+
+nav[class~="fixed"][class~="top-0"] > div > div > button:first-child:hover {
+  opacity: 0.78;
+}
